@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weekly Schedule</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+    }
+
+    .schedule-container {
+        display: grid;
+        grid-template-columns: 120px repeat(5, 1fr);
+        gap: 10px;
+        max-width: 1000px;
+        margin: auto;
+    }
+
+    .header {
+        font-weight: bold;
+        text-align: center;
+        padding: 10px;
+        background: #eee;
+        border-radius: 6px;
+    }
+
+    .time-cell {
+        padding: 10px;
+        text-align: center;
+        background: #e0f7ff;
+        border-radius: 6px;
+        font-weight: bold;
+    }
+
+    .slot {
+        height: 40px;
+        background: #f3f3f3;
+        border-radius: 6px;
+    }
+
+    .note {
+        margin-top: 20px;
+        width: 100%;
+        padding: 15px;
+        border-radius: 6px;
+        background: #e0f7ff;
+        font-weight: bold;
+    }
+</style>
+
+</head>
+<body>
+
+<h2 style="text-align:center;">Weekly Schedule</h2>
+
+<div class="schedule-container">
+
+    <!-- Empty corner cell -->
+    <div></div>
+
+    <!-- Headers -->
+    <div class="header">Monday</div>
+    <div class="header">Tuesday</div>
+    <div class="header">Wednesday</div>
+    <div class="header">Thursday</div>
+    <div class="header">Friday</div>
+
+    <!-- Time rows -->
+    <!-- Repeat pattern for all times -->
+
+    <!-- 08:00 -->
+    <div class="time-cell">08:00</div>
+    <div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div>
+
+    <!-- 09:00 -->
+    <div class="time-cell">09:00</div>
+    <div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div>
+
+    <!-- 10:00 -->
+    <div class="time-cell">10:00</div>
+    <div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div>
+
+    <!-- 11:00 -->
+    <div class="time-cell">11:00</div>
+    <div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div>
+
+    <!-- 12:00 -->
+    <div class="time-cell">12:00</div>
+    <div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div>
+
+    <!-- 13:00 -->
+    <div class="time-cell">13:00</div>
+    <div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div>
+
+    <!-- 14:00 -->
+    <div class="time-cell">14:00</div>
+    <div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div>
+
+    <!-- 15:00 -->
+    <div class="time-cell">15:00</div>
+    <div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div>
+
+    <!-- 16:00 -->
+    <div class="time-cell">16:00</div>
+    <div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div>
+
+</div>
+
+<div class="note">Note:</div>
+
+</body>
+</html>
